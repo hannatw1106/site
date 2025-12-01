@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Хогвартс - Древние Тома</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">📖</div>
+                    <span class="logo-text">Древние Тома</span>
+                </a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">О книге</a></li>
+                        <li><a href="characters.html">Персонажи</a></li>
+                        <li><a href="magic.html">Магия и Заклинания</a></li>
+                        <li><a href="hogwarts.html" class="active">Хогвартс</a></li>
+                        <li><a href="quotes.html">Цитаты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <h1 class="page-title">Хогвартс: Дома и Распределение</h1>
+        <p class="page-subtitle">Откройте для себя благородные дома Хогвартса, узнайте об их ценностях, основателях и прирачах, а затем пройдите тест Распределения, чтобы узнать, какой факультет назовет вас своим.</p>
+
+        <div class="container">
+            <section class="section">
+                <h2 class="section-title">Дома Хогвартса</h2>
+                
+                <div class="houses-grid">
+                    <div class="house-card gryffindor">
+                        <img src="https://images.unsplash.com/photo-1604537466573-5e94508fd243?w=400&h=300&fit=crop" class="house-image" alt="Гриффиндор">
+                        <div class="house-content">
+                            <h3 class="house-name">Гриффиндор</h3>
+                            <h4>Основатель: Годрик Гриффиндор</h4>
+                            <h4>Ценности:</h4>
+                            <ul>
+                                <li>Храбрость</li>
+                                <li>Отвага</li>
+                                <li>Рыцарственность</li>
+                                <li>Благородство</li>
+                            </ul>
+                            <h4>Примеры: Гарри Поттер, Гермиона Грейнджер, Альбус Дамблдор</h4>
+                        </div>
+                    </div>
+
+                    <div class="house-card hufflepuff">
+                        <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=400&h=300&fit=crop" class="house-image" alt="Пуффендуй">
+                        <div class="house-content">
+                            <h3 class="house-name">Пуффендуй</h3>
+                            <h4>Основатель: Хельга Пуффендуй</h4>
+                            <h4>Ценности:</h4>
+                            <ul>
+                                <li>Упорность</li>
+                                <li>Верность</li>
+                                <li>Честность</li>
+                                <li>Трудолюбие</li>
+                            </ul>
+                            <h4>Примеры: Седрик Диггори, Ньют Саламандер, Нимфадора Тонкс</h4>
+                        </div>
+                    </div>
+
+                    <div class="house-card ravenclaw">
+                        <img src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=400&h=300&fit=crop" class="house-image" alt="Когтевран">
+                        <div class="house-content">
+                            <h3 class="house-name">Когтевран</h3>
+                            <h4>Основатель: Кандида Когтевран</h4>
+                            <h4>Ценности:</h4>
+                            <ul>
+                                <li>Мудрость</li>
+                                <li>Интеллект</li>
+                                <li>Творчество</li>
+                                <li>Остроумие</li>
+                            </ul>
+                            <h4>Примеры: Полумна Лавгуд, Чо Чанг, Гилдерой Локхарт</h4>
+                        </div>
+                    </div>
+
+                    <div class="house-card slytherin">
+                        <img src="https://images.unsplash.com/photo-1509114397022-ed747cca3f65?w=400&h=300&fit=crop" class="house-image" alt="Слизерин">
+                        <div class="house-content">
+                            <h3 class="house-name">Слизерин</h3>
+                            <h4>Основатель: Салазар Слизерин</h4>
+                            <h4>Ценности:</h4>
+                            <ul>
+                                <li>Амбиции</li>
+                                <li>Хитрость</li>
+                                <li>Лидерство</li>
+                                <li>Самосохранение</li>
+                            </ul>
+                            <h4>Примеры: Северус Снейп, Драко Малфой, Меропа Мракс</h4>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="quiz-section">
+                <h2>Тест Распределения</h2>
+                <p>Какое из следующих качеств вы цените больше всего?</p>
+                
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 30px;">
+                    <button class="tab-btn">Храбрость</button>
+                    <button class="tab-btn">Верность</button>
+                    <button class="tab-btn">Мудрость</button>
+                    <button class="tab-btn">Амбиции</button>
+                </div>
+                
+                <p style="margin-top: 20px; font-size: 14px; color: #888;">Вопрос 1 из 5</p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Исследовать</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">О книге</a></li>
+                        <li><a href="characters.html">Персонажи</a></li>
+                        <li><a href="magic.html">Заклинания</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Информация</h3>
+                    <ul>
+                        <li><a href="#">Контакты</a></li>
+                        <li><a href="#">Политика конфиденциальности</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#">f</a>
+                        <a href="#">t</a>
+                        <a href="#">i</a>
+                        <a href="#">y</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2023 Древние Тома. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
